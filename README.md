@@ -1,16 +1,16 @@
-# Zerotoprod\:namespace
+# Zerotoprod\Owl2
 
 ![](art/logo.png)
 
-[![Repo](https://img.shields.io/badge/github-gray?logo=github)](https://github.com/zero-to-prod/:slug)
-[![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/zero-to-prod/:slug/test.yml?label=test)](https://github.com/zero-to-prod/:slug/actions)
-[![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/zero-to-prod/:slug/backwards_compatibility.yml?label=backwards_compatibility)](https://github.com/zero-to-prod/:slug/actions)
-[![Packagist Downloads](https://img.shields.io/packagist/dt/zero-to-prod/:slug?color=blue)](https://packagist.org/packages/zero-to-prod/:slug/stats)
-[![php](https://img.shields.io/packagist/php-v/zero-to-prod/:slug.svg?color=purple)](https://packagist.org/packages/zero-to-prod/:slug/stats)
-[![Packagist Version](https://img.shields.io/packagist/v/zero-to-prod/:slug?color=f28d1a)](https://packagist.org/packages/zero-to-prod/:slug)
-[![License](https://img.shields.io/packagist/l/zero-to-prod/:slug?color=pink)](https://github.com/zero-to-prod/:slug/blob/main/LICENSE.md)
-[![wakatime](https://wakatime.com/badge/github/zero-to-prod/:slug.svg)](https://wakatime.com/badge/github/zero-to-prod/:slug)
-[![Hits-of-Code](https://hitsofcode.com/github/zero-to-prod/:slug?branch=main)](https://hitsofcode.com/github/zero-to-prod/:slug/view?branch=main)
+[![Repo](https://img.shields.io/badge/github-gray?logo=github)](https://github.com/zero-to-prod/owl2)
+[![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/zero-to-prod/owl2/test.yml?label=test)](https://github.com/zero-to-prod/owl2/actions)
+[![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/zero-to-prod/owl2/backwards_compatibility.yml?label=backwards_compatibility)](https://github.com/zero-to-prod/owl2/actions)
+[![Packagist Downloads](https://img.shields.io/packagist/dt/zero-to-prod/owl2?color=blue)](https://packagist.org/packages/zero-to-prod/owl2/stats)
+[![php](https://img.shields.io/packagist/php-v/zero-to-prod/owl2.svg?color=purple)](https://packagist.org/packages/zero-to-prod/owl2/stats)
+[![Packagist Version](https://img.shields.io/packagist/v/zero-to-prod/owl2?color=f28d1a)](https://packagist.org/packages/zero-to-prod/owl2)
+[![License](https://img.shields.io/packagist/l/zero-to-prod/owl2?color=pink)](https://github.com/zero-to-prod/owl2/blob/main/LICENSE.md)
+[![wakatime](https://wakatime.com/badge/github/zero-to-prod/owl2.svg)](https://wakatime.com/badge/github/zero-to-prod/owl2)
+[![Hits-of-Code](https://hitsofcode.com/github/zero-to-prod/owl2?branch=main)](https://hitsofcode.com/github/zero-to-prod/owl2/view?branch=main)
 
 ## Contents
 
@@ -25,7 +25,7 @@
 
 ## Introduction
 
-:description
+Owl2 Sdk
 
 ## Requirements
 
@@ -33,10 +33,10 @@
 
 ## Installation
 
-Install `Zerotoprod\:namespace` via [Composer](https://getcomposer.org/):
+Install `Zerotoprod\Owl2` via [Composer](https://getcomposer.org/):
 
 ```bash
-composer require zero-to-prod/:slug
+composer require zero-to-prod/owl2
 ```
 
 This will add the package to your project’s dependencies and create an autoloader entry for it.
@@ -50,11 +50,11 @@ This can be useful for providing documentation for AI agents.
 This can be done using the included script:
 
 ```bash
-# Publish to default location (./docs/zero-to-prod/:slug)
-vendor/bin/zero-to-prod-:slug
+# Publish to default location (./docs/zero-to-prod/owl2)
+vendor/bin/zero-to-prod-owl2
 
 # Publish to custom directory
-vendor/bin/zero-to-prod-:slug /path/to/your/docs
+vendor/bin/zero-to-prod-owl2 /path/to/your/docs
 ```
 
 #### Automatic Documentation Publishing
@@ -65,10 +65,10 @@ You can automatically publish documentation by adding the following to your `com
 {
   "scripts": {
     "post-install-cmd": [
-      "zero-to-prod-:slug"
+      "zero-to-prod-owl2"
     ],
     "post-update-cmd": [
-      "zero-to-prod-:slug"
+      "zero-to-prod-owl2"
     ]
   }
 }
@@ -82,7 +82,7 @@ You can automatically publish documentation by adding the following to your `com
 ## Contributing
 
 Contributions, issues, and feature requests are welcome!
-Feel free to check the [issues](https://github.com/zero-to-prod/:slug/issues) page if you want to contribute.
+Feel free to check the [issues](https://github.com/zero-to-prod/owl2/issues) page if you want to contribute.
 
 1. Fork the repository.
 2. Create a new branch (`git checkout -b feature-branch`).
